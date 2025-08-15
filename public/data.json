@@ -1,0 +1,34 @@
+{
+  "project": [
+    {
+      "id": 1,
+      "title": "Frist Project",
+         "photo":"/Images/pinterest3.jfif"
+   
+   
+    },
+    {
+      "id": 2,
+      "title": "Second Project",
+     "photo":"/Images/pinterest5.jfif"
+   
+    },
+      {
+      "id": 3,
+      "title": "Third Project",
+      "photo":"/Images/pinterest3.jfif"
+   
+    },
+    {
+      "id": 4,
+      "title": "Second Project",
+     "photo":"/Images/pinterest5.jfif"
+   
+    }, 
+    {
+      "id": 5,
+      "title": "Second Project",
+      "photo":"/Images/pinterest3.jfif"
+    }
+  ]
+}
